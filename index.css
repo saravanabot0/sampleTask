@@ -1,0 +1,60 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: monospace;
+}
+.card {
+    /* background-color:darksalmon; */
+    box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    padding: 10px;
+}
+.card .left {
+    width: 50%;
+    /* background-color: darksalmon; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-right:8px double crimson;
+}
+.card .left p {
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.card .left p:hover {
+    background-color:royalblue;
+    color: white;
+}
+.card .right {
+    width:50%;
+    /* background-color: springgreen; */
+    padding: 10px;
+}
+.card .right h1 {
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 5px;
+}
+.active {
+    background-color: rgba(0,0,0,0.8);
+    color: white;
+}
